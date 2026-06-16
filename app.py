@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return jsonify({"message": "API fonctionne"})
+    return jsonify({"message": "API Flask Modifiee"})
 
 @app.route("/api/v1/health")
 def health():
